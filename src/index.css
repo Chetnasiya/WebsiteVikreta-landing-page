@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Surface Colors */
+  --color-canvas: #f6f4ee;
+  --color-surface: #ffffff;
+  --color-surface-2: #efece4;
+  --color-brand: #fac800;
+  --color-brand-hover: #ffde4d;
+  --color-gold: #8a6d00;
+  --color-ink: #121212;
+  --color-ink-2: #1b1b1b;
+  --color-ink-3: #2a2a2a;
+  --color-muted: #5d5b55;
+  --color-footer: #161616;
+  --color-footer-text: #f5f4ef;
+  --color-footer-muted: #9b9a96;
+
+  /* Typography */
+  --font-display: "Anton", Impact, sans-serif;
+  --font-sans: "Inter Tight", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--color-brand);
+    color: var(--color-ink);
+  }
+}
+
+/* Custom Editorial & Animation Utilities */
+.wv-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(18, 18, 18, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 18, 18, 0.08) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(at 30% 30%, #000 0%, transparent 72%);
+}
+
+.wv-outline-dark {
+  -webkit-text-stroke: 1.5px var(--color-ink);
+  color: transparent;
+}
+
+.wv-outline-soft {
+  -webkit-text-stroke: 1.5px rgba(18, 18, 18, 0.16);
+  color: transparent;
+}
+
+@keyframes wv-marquee-left {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes wv-marquee-right {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes wv-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-marquee-left {
+    animation: wv-marquee-left 32s linear infinite;
+  }
+
+  .animate-marquee-right {
+    animation: wv-marquee-right 34s linear infinite;
+  }
+
+  .animate-spin-slow {
+    animation: wv-spin-slow 18s linear infinite;
+  }
+}
