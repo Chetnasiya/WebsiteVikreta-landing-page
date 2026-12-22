@@ -7,7 +7,7 @@ function App() {
         </span>
 
         <h1 className="mt-5 font-display text-5xl sm:text-6xl uppercase leading-[0.95] tracking-tight text-ink">
-          Website Vikreta des Sys Ready
+          Website Vikreta Design System Ready
         </h1>
 
         <p className="mt-4 text-base leading-relaxed text-muted">
