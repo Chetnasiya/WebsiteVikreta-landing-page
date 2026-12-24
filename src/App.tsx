@@ -14,7 +14,7 @@ function App() {
           Tailwind CSS v4, Anton display font, Inter Tight body font, aur saare brand color
           tokens (<code className="text-ink font-semibold">bg-canvas</code>,{' '}
           <code className="text-ink font-semibold">bg-brand</code>,{' '}
-          <code className="text-ink font-semibold">text-ink</code>) active hain.
+          <code className="text-ink font-semibold">text-ink</code>) active hain
         </p>
 
         <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-semibold">
